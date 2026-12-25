@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Бібліотека</string>
+    <string name="add_book">+ Додати книгу</string>
+    <string name="search_hint">Пошук за назвою або автором</string>
+    <string name="stats">Книг у списку: %1$d · прочитано: %2$d</string>
+    <string name="empty_list">Бібліотека порожня. Додайте першу книгу.</string>
+    <string name="nothing_found">Нічого не знайдено</string>
+    <string name="edit">Редагувати</string>
+    <string name="delete">Видалити</string>
+    <string name="cancel">Скасувати</string>
+    <string name="save">Зберегти</string>
+    <string name="delete_title">Видалення книги</string>
+    <string name="delete_message">Видалити «%1$s»? Цю дію не можна скасувати.</string>
+    <string name="deleted">Книгу видалено</string>
+    <string name="saved">Книгу збережено</string>
+    <string name="error_request">Помилка в опрацюванні запиту</string>
+    <string name="error_fields">Перевірте введені дані</string>
+    <string name="title_create">Нова книга</string>
+    <string name="title_edit">Редагування</string>
+    <string name="title_view">Перегляд</string>
+    <string name="label_title">Назва</string>
+    <string name="label_author">Автор</string>
+    <string name="label_genre">Жанр</string>
+    <string name="label_year">Рік видання</string>
+    <string name="label_pages">Кількість сторінок</string>
+    <string name="label_read">Прочитана</string>
+
+    <string-array name="genres">
+        <item>Роман</item>
+        <item>Повість</item>
+        <item>Поезія</item>
+        <item>Драма</item>
+        <item>Фантастика</item>
+        <item>Детектив</item>
+        <item>Наукова література</item>
+        <item>Інше</item>
+    </string-array>
+</resources>
